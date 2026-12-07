@@ -469,6 +469,16 @@
         "contents": "2026-11-01",
         "tag": "Exact"
       }
+    ],
+    [
+      {
+        "contents": "2026-11-01",
+        "tag": "Exact"
+      },
+      {
+        "contents": "2026-12-01",
+        "tag": "Exact"
+      }
     ]
   ],
   "cbrSubreports": [
@@ -943,6 +953,16 @@
             },
             {
               "contents": "2026-11-01",
+              "tag": "Exact"
+            }
+          ],
+          [
+            {
+              "contents": "2026-11-01",
+              "tag": "Exact"
+            },
+            {
+              "contents": "2026-12-01",
               "tag": "Exact"
             }
           ]
@@ -1889,6 +1909,26 @@
                     "asrounding": "HardRounding"
                   }
                 }
+              ],
+              [
+                {
+                  "acommodity": "€",
+                  "acost": null,
+                  "acostbasis": null,
+                  "aquantity": {
+                    "decimalMantissa": 41082,
+                    "decimalPlaces": 2,
+                    "floatingPoint": 410.82
+                  },
+                  "astyle": {
+                    "ascommodityside": "L",
+                    "ascommodityspaced": false,
+                    "asdecimalmark": ",",
+                    "asdigitgroups": null,
+                    "asprecision": 2,
+                    "asrounding": "HardRounding"
+                  }
+                }
               ]
             ],
             "prrAverage": [
@@ -1897,9 +1937,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 8707180851064,
-                  "decimalPlaces": 10,
-                  "floatingPoint": 870.7180851064
+                  "decimalMantissa": 861136875,
+                  "decimalPlaces": 6,
+                  "floatingPoint": 861.136875
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -1918,9 +1958,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 4092375,
+                  "decimalMantissa": 4133457,
                   "decimalPlaces": 2,
-                  "floatingPoint": 40923.75
+                  "floatingPoint": 41334.57
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -2875,6 +2915,26 @@
                   "asrounding": "HardRounding"
                 }
               }
+            ],
+            [
+              {
+                "acommodity": "€",
+                "acost": null,
+                "acostbasis": null,
+                "aquantity": {
+                  "decimalMantissa": 41082,
+                  "decimalPlaces": 2,
+                  "floatingPoint": 410.82
+                },
+                "astyle": {
+                  "ascommodityside": "L",
+                  "ascommodityspaced": false,
+                  "asdecimalmark": ",",
+                  "asdigitgroups": null,
+                  "asprecision": 2,
+                  "asrounding": "HardRounding"
+                }
+              }
             ]
           ],
           "prrAverage": [
@@ -2883,9 +2943,9 @@
               "acost": null,
               "acostbasis": null,
               "aquantity": {
-                "decimalMantissa": 8707180851064,
-                "decimalPlaces": 10,
-                "floatingPoint": 870.7180851064
+                "decimalMantissa": 861136875,
+                "decimalPlaces": 6,
+                "floatingPoint": 861.136875
               },
               "astyle": {
                 "ascommodityside": "L",
@@ -2904,9 +2964,9 @@
               "acost": null,
               "acostbasis": null,
               "aquantity": {
-                "decimalMantissa": 4092375,
+                "decimalMantissa": 4133457,
                 "decimalPlaces": 2,
-                "floatingPoint": 40923.75
+                "floatingPoint": 41334.57
               },
               "astyle": {
                 "ascommodityside": "L",
@@ -3393,6 +3453,16 @@
             },
             {
               "contents": "2026-11-01",
+              "tag": "Exact"
+            }
+          ],
+          [
+            {
+              "contents": "2026-11-01",
+              "tag": "Exact"
+            },
+            {
+              "contents": "2026-12-01",
               "tag": "Exact"
             }
           ]
@@ -4339,6 +4409,26 @@
                     "asrounding": "HardRounding"
                   }
                 }
+              ],
+              [
+                {
+                  "acommodity": "€",
+                  "acost": null,
+                  "acostbasis": null,
+                  "aquantity": {
+                    "decimalMantissa": 43805,
+                    "decimalPlaces": 2,
+                    "floatingPoint": 438.05
+                  },
+                  "astyle": {
+                    "ascommodityside": "L",
+                    "ascommodityspaced": false,
+                    "asdecimalmark": ",",
+                    "asdigitgroups": null,
+                    "asprecision": 2,
+                    "asrounding": "HardRounding"
+                  }
+                }
               ]
             ],
             "prrAverage": [
@@ -4347,9 +4437,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 4557740425532,
+                  "decimalMantissa": 4554047916667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 455.7740425532
+                  "floatingPoint": 455.4047916667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -4368,9 +4458,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 2142138,
+                  "decimalMantissa": 2185943,
                   "decimalPlaces": 2,
-                  "floatingPoint": 21421.38
+                  "floatingPoint": 21859.43
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5305,6 +5395,26 @@
                     "asrounding": "HardRounding"
                   }
                 }
+              ],
+              [
+                {
+                  "acommodity": "€",
+                  "acost": null,
+                  "acostbasis": null,
+                  "aquantity": {
+                    "decimalMantissa": 43805,
+                    "decimalPlaces": 2,
+                    "floatingPoint": 438.05
+                  },
+                  "astyle": {
+                    "ascommodityside": "L",
+                    "ascommodityspaced": false,
+                    "asdecimalmark": ",",
+                    "asdigitgroups": null,
+                    "asprecision": 2,
+                    "asrounding": "HardRounding"
+                  }
+                }
               ]
             ],
             "prrAverage": [
@@ -5313,9 +5423,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 3899651063830,
-                  "decimalPlaces": 10,
-                  "floatingPoint": 389.965106383
+                  "decimalMantissa": 390966875,
+                  "decimalPlaces": 6,
+                  "floatingPoint": 390.966875
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5334,9 +5444,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 1832836,
+                  "decimalMantissa": 1876641,
                   "decimalPlaces": 2,
-                  "floatingPoint": 18328.36
+                  "floatingPoint": 18766.41
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5435,6 +5545,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -5443,9 +5554,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 469272340426,
+                  "decimalMantissa": 459495833333,
                   "decimalPlaces": 10,
-                  "floatingPoint": 46.9272340426
+                  "floatingPoint": 45.9495833333
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5546,6 +5657,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -5554,9 +5666,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 257442553191,
+                  "decimalMantissa": 252079166667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 25.7442553191
+                  "floatingPoint": 25.2079166667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5657,6 +5769,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -5665,9 +5778,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 211829787234,
+                  "decimalMantissa": 207416666667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 21.1829787234
+                  "floatingPoint": 20.7416666667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5768,6 +5881,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -5776,9 +5890,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 112338297872,
+                  "decimalMantissa": 109997916667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 11.2338297872
+                  "floatingPoint": 10.9997916667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -5917,6 +6031,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -5925,9 +6040,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 42665957447,
+                  "decimalMantissa": 41777083333,
                   "decimalPlaces": 10,
-                  "floatingPoint": 4.2665957447
+                  "floatingPoint": 4.1777083333
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -6066,7 +6181,8 @@
                     "asrounding": "HardRounding"
                   }
                 }
-              ]
+              ],
+              []
             ],
             "prrAverage": [
               {
@@ -6074,9 +6190,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 20557446809,
+                  "decimalMantissa": 20129166667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 2.0557446809
+                  "floatingPoint": 2.0129166667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -6538,6 +6654,7 @@
               [],
               [],
               [],
+              [],
               []
             ],
             "prrAverage": [
@@ -6546,9 +6663,9 @@
                 "acost": null,
                 "acostbasis": null,
                 "aquantity": {
-                  "decimalMantissa": 13255319149,
+                  "decimalMantissa": 12979166667,
                   "decimalPlaces": 10,
-                  "floatingPoint": 1.3255319149
+                  "floatingPoint": 1.2979166667
                 },
                 "astyle": {
                   "ascommodityside": "L",
@@ -7524,6 +7641,26 @@
                   "asrounding": "HardRounding"
                 }
               }
+            ],
+            [
+              {
+                "acommodity": "€",
+                "acost": null,
+                "acostbasis": null,
+                "aquantity": {
+                  "decimalMantissa": 43805,
+                  "decimalPlaces": 2,
+                  "floatingPoint": 438.05
+                },
+                "astyle": {
+                  "ascommodityside": "L",
+                  "ascommodityspaced": false,
+                  "asdecimalmark": ",",
+                  "asdigitgroups": null,
+                  "asprecision": 2,
+                  "asrounding": "HardRounding"
+                }
+              }
             ]
           ],
           "prrAverage": [
@@ -7532,9 +7669,9 @@
               "acost": null,
               "acostbasis": null,
               "aquantity": {
-                "decimalMantissa": 4557740425532,
+                "decimalMantissa": 4554047916667,
                 "decimalPlaces": 10,
-                "floatingPoint": 455.7740425532
+                "floatingPoint": 455.4047916667
               },
               "astyle": {
                 "ascommodityside": "L",
@@ -7553,9 +7690,9 @@
               "acost": null,
               "acostbasis": null,
               "aquantity": {
-                "decimalMantissa": 2142138,
+                "decimalMantissa": 2185943,
                 "decimalPlaces": 2,
-                "floatingPoint": 21421.38
+                "floatingPoint": 21859.43
               },
               "astyle": {
                 "ascommodityside": "L",
@@ -7572,7 +7709,7 @@
       false
     ]
   ],
-  "cbrTitle": "Monthly Income Statement 2022-12-01..2026-10-31",
+  "cbrTitle": "Monthly Income Statement 2022-12-01..2026-11-30",
   "cbrTotals": {
     "prrAmounts": [
       [
@@ -8514,6 +8651,26 @@
             "asrounding": "HardRounding"
           }
         }
+      ],
+      [
+        {
+          "acommodity": "€",
+          "acost": null,
+          "acostbasis": null,
+          "aquantity": {
+            "decimalMantissa": -2723,
+            "decimalPlaces": 2,
+            "floatingPoint": -27.23
+          },
+          "astyle": {
+            "ascommodityside": "L",
+            "ascommodityspaced": false,
+            "asdecimalmark": ",",
+            "asdigitgroups": null,
+            "asprecision": 2,
+            "asrounding": "HardRounding"
+          }
+        }
       ]
     ],
     "prrAverage": [
@@ -8522,9 +8679,9 @@
         "acost": null,
         "acostbasis": null,
         "aquantity": {
-          "decimalMantissa": 4149440425532,
+          "decimalMantissa": 4057320833333,
           "decimalPlaces": 10,
-          "floatingPoint": 414.9440425532
+          "floatingPoint": 405.7320833333
         },
         "astyle": {
           "ascommodityside": "L",
@@ -8543,9 +8700,9 @@
         "acost": null,
         "acostbasis": null,
         "aquantity": {
-          "decimalMantissa": 1950237,
+          "decimalMantissa": 1947514,
           "decimalPlaces": 2,
-          "floatingPoint": 19502.37
+          "floatingPoint": 19475.14
         },
         "astyle": {
           "ascommodityside": "L",
