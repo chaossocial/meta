@@ -76,3 +76,4 @@ build-iPhoneSimulator/
 
 bin/report_log.txt
 bin/report_id_cache.txt
+bin/report_log_seen.txt
