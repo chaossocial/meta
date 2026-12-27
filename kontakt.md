@@ -15,6 +15,6 @@ uns bitte nicht auf unseren privaten Accounts, wenn ihr Admin- oder Moderationsk
 ### Einladungen
 
 Wir betreiben chaos.social nach dem Web-of-Trust-Prinzip:
-Wer einen Accoung hat, kann Einladungslinks für Leute erstellen, die gut auf die Instanz passen würden.
+Wer einen Account hat, kann Einladungslinks für Leute erstellen, die gut auf die Instanz passen würden.
 
 Das heißt auch, dass wir in unserer Rolle als Admins keine Einladungen verteilen. Bitte fragt stattdessen eure Freunde!
